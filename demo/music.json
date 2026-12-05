@@ -1,0 +1,77 @@
+[
+  {
+    "id": "jazz-hop",
+    "name": "Jazz Hop",
+    "artist": "Ketsa",
+    "year": 0,
+    "cover": "music/jazz-hop/cover.jpg",
+    "tracks": [
+      {
+        "file": "music/jazz-hop/01-pacing.mp3",
+        "title": "Pacing",
+        "track": 1,
+        "duration": 30
+      },
+      {
+        "file": "music/jazz-hop/02-make-it-good.mp3",
+        "title": "Make It Good",
+        "track": 2,
+        "duration": 30
+      },
+      {
+        "file": "music/jazz-hop/03-words.mp3",
+        "title": "Words",
+        "track": 3,
+        "duration": 30
+      }
+    ]
+  },
+  {
+    "id": "exotica",
+    "name": "Exotica",
+    "artist": "Juanitos",
+    "year": 0,
+    "cover": "music/exotica/cover.jpg",
+    "tracks": [
+      {
+        "file": "music/exotica/06-exotica.mp3",
+        "title": "Exotica",
+        "track": 6,
+        "duration": 30
+      },
+      {
+        "file": "music/exotica/08-en-croisiere.mp3",
+        "title": "En Croisière",
+        "track": 8,
+        "duration": 30
+      },
+      {
+        "file": "music/exotica/10-strange-italian-song.mp3",
+        "title": "Strange Italian Song",
+        "track": 10,
+        "duration": 30
+      }
+    ]
+  },
+  {
+    "id": "eroica",
+    "name": "Eroica",
+    "artist": "Beethoven · Musopen Symphony",
+    "year": 0,
+    "cover": "music/eroica/cover.jpg",
+    "tracks": [
+      {
+        "file": "music/eroica/03-scherzo.mp3",
+        "title": "III. Scherzo. Allegro vivace",
+        "track": 3,
+        "duration": 30
+      },
+      {
+        "file": "music/eroica/04-finale.mp3",
+        "title": "IV. Finale. Allegro molto",
+        "track": 4,
+        "duration": 30
+      }
+    ]
+  }
+]
