@@ -1,0 +1,66 @@
+{
+  "id": "home-mustache",
+  "kind": "home",
+  "name": "Mustache",
+  "description": "The lock opened: what waits in a few lines, and the apps as words in blocks you swipe, on the lock's cobalt and cream.",
+  "icon": {
+    "name": "",
+    "url": "",
+    "file": "",
+    "text": "",
+    "ink": false
+  },
+  "color": "#2457c5",
+  "categories": [
+    "Homes"
+  ],
+  "layouts": [
+    "phone"
+  ],
+  "entry": "bundle/",
+  "window": null,
+  "adapter": null,
+  "home": {
+    "theme": "cobalt",
+    "options": [
+      {
+        "id": "layout",
+        "name": "Layout",
+        "choices": [
+          {
+            "id": "lines",
+            "name": "Lines and apps"
+          },
+          {
+            "id": "words",
+            "name": "Words"
+          }
+        ],
+        "default": "lines"
+      },
+      {
+        "id": "marks",
+        "name": "App marks",
+        "choices": [
+          {
+            "id": "square",
+            "name": "Colours"
+          },
+          {
+            "id": "glyph",
+            "name": "Glyphs"
+          },
+          {
+            "id": "plain",
+            "name": "Names"
+          }
+        ],
+        "default": "square"
+      }
+    ],
+    "preview": "preview.png"
+  },
+  "uses": [],
+  "version": "1.0.2",
+  "tested": []
+}

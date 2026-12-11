@@ -1,0 +1,1 @@
+import{f as e}from"./chunk-PMGFUDOW.js";import{w as o}from"./chunk-Z3JIPLDA.js";var r=o("conversation",{$store:"device",number:e.string({defaultValue:""}),last:e.string({defaultValue:""}),at:e.number({defaultValue:0}),unread:e.number({defaultValue:0})}),t=r;var u=t;export{u as a};

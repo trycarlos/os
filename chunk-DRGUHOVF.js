@@ -1,0 +1,1 @@
+var i={track:()=>{},ready:()=>{}};var d=(t,r)=>{let e=i.track(r);return e&&t.then(e,e),t};var o=class{list=[];own(r){this.list.push(r)}drain(r){for(let e of this.list.splice(0))try{e()}catch(n){console.error(`[controller] teardown failed in "${r}":`,n)}}};export{i as a,d as b,o as c};

@@ -1,0 +1,31 @@
+{
+  "id": "lock-glance",
+  "kind": "lockscreen",
+  "name": "Glance",
+  "description": "Start, locked: the person, the time, today, what waits and the projects, as tiles over the wallpaper.",
+  "icon": {
+    "name": "",
+    "url": "",
+    "file": "",
+    "text": "",
+    "ink": false
+  },
+  "color": "#1d2130",
+  "categories": [
+    "Lock screens"
+  ],
+  "layouts": [
+    "phone"
+  ],
+  "entry": "bundle/",
+  "window": null,
+  "adapter": null,
+  "lock": {
+    "theme": "night",
+    "mark": "mark.svg",
+    "preview": "preview.png"
+  },
+  "uses": [],
+  "version": "1.0.3",
+  "tested": []
+}

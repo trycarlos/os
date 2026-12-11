@@ -1,0 +1,289 @@
+{
+  "version": "1.5.1",
+  "files": [
+    {
+      "path": "404.html",
+      "size": 351
+    },
+    {
+      "path": "_headers",
+      "size": 795
+    },
+    {
+      "path": "cards/classic/10C.svg",
+      "size": 1873
+    },
+    {
+      "path": "cards/classic/10D.svg",
+      "size": 1770
+    },
+    {
+      "path": "cards/classic/10H.svg",
+      "size": 1854
+    },
+    {
+      "path": "cards/classic/10S.svg",
+      "size": 1867
+    },
+    {
+      "path": "cards/classic/2C.svg",
+      "size": 1130
+    },
+    {
+      "path": "cards/classic/2D.svg",
+      "size": 1027
+    },
+    {
+      "path": "cards/classic/2H.svg",
+      "size": 1111
+    },
+    {
+      "path": "cards/classic/2S.svg",
+      "size": 1124
+    },
+    {
+      "path": "cards/classic/3C.svg",
+      "size": 1238
+    },
+    {
+      "path": "cards/classic/3D.svg",
+      "size": 1135
+    },
+    {
+      "path": "cards/classic/3H.svg",
+      "size": 1219
+    },
+    {
+      "path": "cards/classic/3S.svg",
+      "size": 1232
+    },
+    {
+      "path": "cards/classic/4C.svg",
+      "size": 1292
+    },
+    {
+      "path": "cards/classic/4D.svg",
+      "size": 1189
+    },
+    {
+      "path": "cards/classic/4H.svg",
+      "size": 1273
+    },
+    {
+      "path": "cards/classic/4S.svg",
+      "size": 1286
+    },
+    {
+      "path": "cards/classic/5C.svg",
+      "size": 1397
+    },
+    {
+      "path": "cards/classic/5D.svg",
+      "size": 1294
+    },
+    {
+      "path": "cards/classic/5H.svg",
+      "size": 1378
+    },
+    {
+      "path": "cards/classic/5S.svg",
+      "size": 1391
+    },
+    {
+      "path": "cards/classic/6C.svg",
+      "size": 1481
+    },
+    {
+      "path": "cards/classic/6D.svg",
+      "size": 1378
+    },
+    {
+      "path": "cards/classic/6H.svg",
+      "size": 1462
+    },
+    {
+      "path": "cards/classic/6S.svg",
+      "size": 1475
+    },
+    {
+      "path": "cards/classic/7C.svg",
+      "size": 1542
+    },
+    {
+      "path": "cards/classic/7D.svg",
+      "size": 1439
+    },
+    {
+      "path": "cards/classic/7H.svg",
+      "size": 1523
+    },
+    {
+      "path": "cards/classic/7S.svg",
+      "size": 1536
+    },
+    {
+      "path": "cards/classic/8C.svg",
+      "size": 1720
+    },
+    {
+      "path": "cards/classic/8D.svg",
+      "size": 1617
+    },
+    {
+      "path": "cards/classic/8H.svg",
+      "size": 1701
+    },
+    {
+      "path": "cards/classic/8S.svg",
+      "size": 1714
+    },
+    {
+      "path": "cards/classic/9C.svg",
+      "size": 1782
+    },
+    {
+      "path": "cards/classic/9D.svg",
+      "size": 1679
+    },
+    {
+      "path": "cards/classic/9H.svg",
+      "size": 1763
+    },
+    {
+      "path": "cards/classic/9S.svg",
+      "size": 1776
+    },
+    {
+      "path": "cards/classic/AC.svg",
+      "size": 1030
+    },
+    {
+      "path": "cards/classic/AD.svg",
+      "size": 927
+    },
+    {
+      "path": "cards/classic/AH.svg",
+      "size": 1011
+    },
+    {
+      "path": "cards/classic/AS.svg",
+      "size": 1374
+    },
+    {
+      "path": "cards/classic/JC.svg",
+      "size": 1211
+    },
+    {
+      "path": "cards/classic/JD.svg",
+      "size": 1108
+    },
+    {
+      "path": "cards/classic/JH.svg",
+      "size": 1192
+    },
+    {
+      "path": "cards/classic/JS.svg",
+      "size": 1205
+    },
+    {
+      "path": "cards/classic/KC.svg",
+      "size": 1236
+    },
+    {
+      "path": "cards/classic/KD.svg",
+      "size": 1133
+    },
+    {
+      "path": "cards/classic/KH.svg",
+      "size": 1217
+    },
+    {
+      "path": "cards/classic/KS.svg",
+      "size": 1230
+    },
+    {
+      "path": "cards/classic/QC.svg",
+      "size": 1253
+    },
+    {
+      "path": "cards/classic/QD.svg",
+      "size": 1150
+    },
+    {
+      "path": "cards/classic/QH.svg",
+      "size": 1234
+    },
+    {
+      "path": "cards/classic/QS.svg",
+      "size": 1247
+    },
+    {
+      "path": "cards/classic/court-J.svg",
+      "size": 18581
+    },
+    {
+      "path": "cards/classic/court-K.svg",
+      "size": 25654
+    },
+    {
+      "path": "cards/classic/court-Q.svg",
+      "size": 16605
+    },
+    {
+      "path": "chunk-ASRH4ISF.js",
+      "size": 4455
+    },
+    {
+      "path": "daisy-TXHTI5SQ.js",
+      "size": 2931
+    },
+    {
+      "path": "default-LDBT72XO.js",
+      "size": 2866
+    },
+    {
+      "path": "gruvbox-dark-KQETGJI4.js",
+      "size": 4996
+    },
+    {
+      "path": "gruvbox-light-PZQFSRQ3.js",
+      "size": 2203
+    },
+    {
+      "path": "index.html",
+      "size": 351
+    },
+    {
+      "path": "indexeddb-6FDXDM3I.js",
+      "size": 5770
+    },
+    {
+      "path": "module-0-YKZST7IU.js",
+      "size": 250123
+    },
+    {
+      "path": "neobrutalist-NH7X4JL6.js",
+      "size": 2708
+    },
+    {
+      "path": "previews/finish.json",
+      "size": 42375
+    },
+    {
+      "path": "previews/opening.json",
+      "size": 3889
+    },
+    {
+      "path": "robots.txt",
+      "size": 23
+    },
+    {
+      "path": "style-0-N5YQX42C.css",
+      "size": 21847
+    },
+    {
+      "path": "worker.js",
+      "size": 72047
+    }
+  ]
+}

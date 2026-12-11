@@ -1,0 +1,443 @@
+/
+  Cache-Control: no-cache
+
+/404.html
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
+/app-EAJMHNE5.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps-B3ZOARDH.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/module-0-RSWHFRLZ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/camera/style-0-5S44V6L7.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/module-0-AP3JK2PL.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/files/style-0-LCYKSIRY.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/module-0-4HFHVJSM.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/minesweeper/style-0-4AU4WS73.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/module-0-OTP6RE3X.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/music/style-0-UFCBHWFG.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/module-0-3AIZFTDI.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/photos/style-0-SWUKHUCO.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/module-0-YKZST7IU.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/solitaire/style-0-N5YQX42C.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/module-0-GYXBV2L6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/apps/terminal/style-0-TEEG6DL3.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/backend-W7KNJKLE.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/boot-MKWHLPSR.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/browser-PW35UP26.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/carlos-env-EGGVHP4E.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/carlos-keys-O3S4UDKL.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-4DGYJQ5P.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-4FDFBD6F.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-5JP3J3U3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-5YKTLYV2.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-7VH35KND.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-A5TKHLHL.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-CXLW2YVL.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-DI3NSRSK.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-DRGUHOVF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-ETM7YZ3N.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-G3PVCSY2.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-G6YNAGZ2.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-GZY6CKWM.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-HEDRKNBA.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-HQHT32LZ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-I3ESDXAQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-JKQCANKI.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-JXUCJ2WJ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-LJJKK5YN.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-MGWWOUMW.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-OGKH4K5M.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-OUKJ3QW7.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-PMGFUDOW.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-S3PYYLJW.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-SWK4E4RE.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-T2D7O5SX.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-V5KUJKIE.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-XMJI5EEO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/chunk-Z3JIPLDA.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/device-PLCQB653.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/module-0-DOMFZVOU.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/homes/home-mustache/style-0-UVTRF6BA.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/keyboard-XYONGVB5.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/language-AOSQ4LBJ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/lock-MN3LEG47.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/module-0-VZAVH2CM.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-glance/style-0-SEX2SMKC.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/chunk-ASRH4ISF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/daisy-TXHTI5SQ.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/default-LDBT72XO.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/gruvbox-dark-KQETGJI4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/gruvbox-light-PZQFSRQ3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/indexeddb-6FDXDM3I.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/module-0-5HLGCYIS.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/locks/lock-mustache/style-0-H73THCPM.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/messages-NA2GA56S.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/module-0-DAWSQEWD.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/neobrutalist-NH7X4JL6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/passwords-5QECW47L.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/person-ETZAQNTU.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/power-5XD4APEN.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/search-KW4ZHW4S.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/style-0-6JPKCIR5.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/switcher-OACU5YIR.js
+  Cache-Control: public, max-age=31536000, immutable

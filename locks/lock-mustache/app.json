@@ -1,0 +1,32 @@
+{
+  "id": "lock-mustache",
+  "kind": "lockscreen",
+  "name": "Mustache",
+  "description": "The time stacked large on the boot splash's cobalt, what waits in a few lines, and a mustache to slide into the lock.",
+  "icon": {
+    "name": "",
+    "url": "",
+    "file": "",
+    "text": "",
+    "ink": false
+  },
+  "color": "#2457c5",
+  "categories": [
+    "Lock screens"
+  ],
+  "layouts": [
+    "phone",
+    "desktop"
+  ],
+  "entry": "bundle/",
+  "window": null,
+  "adapter": null,
+  "lock": {
+    "theme": "cobalt",
+    "mark": "mark.svg",
+    "preview": "preview.png"
+  },
+  "uses": [],
+  "version": "1.2.0",
+  "tested": []
+}
